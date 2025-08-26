@@ -1,0 +1,71 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Search menu items</title>
+        <meta name="description" content="Example of searching for items in a menu.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="apple-touch-icon" href="icon.png">
+        <link rel="stylesheet" href="/fomantic/semantic.min.css">
+        <link rel="stylesheet" href="/css/main.css">
+    </head>
+
+    <body>
+
+        <div class="ui container segment">
+            <h1 class="ui header">
+                Search in menu
+                <div class="sub header">Example of implementing item search in a menu.</div>
+            </h1>
+
+        </div>
+        <div class="ui two column grid container">
+            <div class="stretched row">
+                <div class="four wide column">
+                    <div class="ui vertical menu" id="menu">
+                        <div class="item">
+                            <div class="ui icon input">
+                                <i class="search icon" id="search-icon"></i>
+                                <input type="text" id="search-input" placeholder="F3" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Austr%C3%A1lia">Austrália</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Argentina">Argentina</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/%C3%81ustria">Áustria</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Barbados">Barbados</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Bahrein">Barein</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Burquina_Fasso">Burkina Faso</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Brunei">Brunei</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Coreia_do_Norte">Coréia do Norte</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Emirados_%C3%81rabes_Unidos">Emirados Árabes Unidos</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Coreia_do_Sul">Coréia do Sul</a>
+                        <a class="item" href="https://pt.wikipedia.org/wiki/Estados_Unidos">Estados Unidos</a>
+                    </div>
+                </div>
+                <div class="twelve wide column">
+                    <div class="ui segment">
+                        <div class="ui info message" id="content">
+                            <p>Find on menu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--<template id="alert"></template>-->
+
+        <script src="js/main.js"></script>
+        <script>
+            document.querySelectorAll('#menu > a.item').forEach((el) => el.addEventListener('click', function (event) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    document.getElementById('content').innerText = 'You try access ' + event.target.href;
+                }));
+        </script>
+
+    </body>
+
+</html>

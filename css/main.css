@@ -1,0 +1,18 @@
+/*Classes utilitárias para atribuir transição para a filtragem.*/
+#menu > a {
+    transition-property: all;
+    transition-duration: 1s;
+    transition-delay: 0.1s;
+}
+
+#menu > a.filtered {
+    transition-property: all;
+    transition-duration: 1s;
+    transition-delay: 0.1s;
+}
+
+#menu > a.filtered[data-selected] {
+    transition-property: all;
+    transition-duration: 1s;
+    transition-delay: 0.1s;
+}
